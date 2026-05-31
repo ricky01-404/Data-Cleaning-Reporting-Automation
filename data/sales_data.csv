@@ -1,0 +1,106 @@
+Order ID,Customer Name,Product,Category,Region,Sales,Quantity,Order Date,Payment Method
+1000,Priya,Printer,Electronics,North,2639.0,1,16-03-2024,UPI
+1001,pooja,Headphones,Accessories,east,47925.0,3,13/04/24,UPI
+1002, Aman ,Mouse,Accessories,North,7698.0,3,13/04/24,Cash
+1003,Pooja,Keyboard,Accessories,north,59028.0,2,08 Apr 2024,Card
+1004,aman,Monitor,Electronics,west,14730.0,1,2024-03-18,Card
+1005,Vikram,Printer,Electronics,South,15392.0,3,21 Feb 2024,Cash
+1006, Rohit ,Monitor,Electronics,West,58978.0,3,April 05 2024,UPI
+1007, Neha ,Headphones,Accessories,west,6957.0,1,17/03/24,Cash
+1008,priya,Laptop,Electronics,north,50209.0,1,07-02-2024,Cash
+1009, Vikram ,Mouse,Accessories,north,7973.0,1,17 Mar 2024,Card
+1010,rahul,Mouse,Accessories,East,16785.0,2,17-01-2024,Cash
+1011,sneha,Printer,Electronics,North,45019.0,3,2024-01-16,Cash
+1012,sneha,Headphones,Accessories,East,39564.0,3,January 10 2024,Cash
+1013,POOJA,Mouse,Accessories,west,52420.0,1,13-01-2024,Cash
+1014,priya,Laptop,Electronics,East,4972.0,1,18-01-2024,UPI
+1015, Vikram ,Monitor,Electronics,South,7416.0,2,22-02-2024,UPI
+1016,RAHUL,Monitor,Electronics,South,52384.0,3,2024-01-20,Cash
+1017,Rahul,Keyboard,Accessories,south,4286.0,1,2024-04-18,UPI
+1018,sneha,Headphones,Accessories,south,38940.0,3,29 Apr 2024,Card
+1019,kiran,Mouse,Accessories,south,30964.0,1,January 10 2024,UPI
+1020,AMAN,Mouse,Accessories,south,55640.0,1,March 26 2024,UPI
+1021,VIKRAM,Laptop,Electronics,north,11187.0,3,05-03-2024,Card
+1022,Rahul,Laptop,Electronics,North,42753.0,2,12/03/24,Card
+1023,Vikram,Headphones,Accessories,East,3741.0,3,2024-01-27,UPI
+1024,Ankit,Mouse,Accessories,north,12754.0,2,2024-02-04,UPI
+1025,NEHA,Mouse,Accessories,east,23915.0,2,21 Feb 2024,Cash
+1026,ROHIT,Headphones,Accessories,north,36141.0,3,January 23 2024,Card
+1027, Aman ,Printer,Electronics,south,29599.0,2,02/02/24,Card
+1028,AMAN,Laptop,Electronics,West,41839.0,3,26-03-2024,UPI
+1029, Rohit ,Monitor,Electronics,west,12405.0,3,2024-02-06,Card
+1030,SNEHA,Printer,Electronics,South,34500.0,3,2024-01-12,UPI
+1031, Sneha ,Laptop,Electronics,West,32138.0,2,01-04-2024,Cash
+1032, Rahul ,Printer,Electronics,North,59501.0,2,April 12 2024,Card
+1033, Neha ,Mouse,Accessories,west,37629.0,2,April 16 2024,Card
+1034,KIRAN,Mouse,Accessories,East,51188.0,3,31 Jan 2024,UPI
+1035,rohit,Mouse,Accessories,West,46478.0,2,23/02/24,Cash
+1036,NEHA,Monitor,Electronics,West,20569.0,2,2024-03-03,Card
+1037,Rohit,Keyboard,Accessories,North,48459.0,1,26-04-2024,Card
+1038,RAHUL,Mouse,Accessories,North,14871.0,3,06-04-2024,Cash
+1039,rahul,Headphones,Accessories,south,23935.0,2,17/04/24,Cash
+1040,POOJA,Laptop,Electronics,north,17793.0,1,2024-04-09,Cash
+1041,Rohit,Printer,Electronics,east,26995.0,2,14 Jan 2024,Cash
+1042,priya,Keyboard,Accessories,south,1829.0,1,16-02-2024,Cash
+1043,neha,Headphones,Accessories,west,48908.0,1,05-02-2024,UPI
+1044,aman,Monitor,Electronics,south,24253.0,3,12/03/24,Card
+1045, Sneha ,Headphones,Accessories,east,47651.0,1,2024-02-07,Card
+1046,vikram,Headphones,Accessories,south,49885.0,3,09 Feb 2024,UPI
+1047,VIKRAM,Printer,Electronics,South,50950.0,3,2024-01-13,Card
+1048,VIKRAM,Laptop,Electronics,west,4573.0,1,14/01/24,Card
+1049,Rahul,Mouse,Accessories,south,17546.0,2,January 10 2024,UPI
+1050,PRIYA,Mouse,Accessories,West,37573.0,2,26-04-2024,Cash
+1051,Priya,Printer,Electronics,north,14829.0,2,January 23 2024,Card
+1052,POOJA,Printer,Electronics,South,16170.0,3,2024-01-10,Cash
+1053, Ankit ,Mouse,Accessories,west,18408.0,3,26/02/24,Cash
+1054,Neha,Headphones,Accessories,North,29688.0,3,18 Mar 2024,Cash
+1055, Pooja ,Keyboard,Accessories,north,12481.0,3,January 24 2024,Card
+1056,Aman,Monitor,Electronics,north,22040.0,3,06-02-2024,Card
+1057,priya,Keyboard,Accessories,west,51629.0,3,22/02/24,UPI
+1058,kiran,Mouse,Accessories,South,19876.0,1,January 04 2024,Cash
+1059,PRIYA,Monitor,Electronics,west,8435.0,2,04 Mar 2024,UPI
+1060,VIKRAM,Monitor,Electronics,east,10479.0,2,February 13 2024,Cash
+1061,neha,Headphones,Accessories,South,36296.0,3,28 Feb 2024,Card
+1062,aman,Laptop,Electronics,north,54176.0,2,04/03/24,UPI
+1063,Neha,Headphones,Accessories,west,2005.0,3,20-03-2024,Cash
+1064, Neha ,Printer,Electronics,north,58172.0,3,30/01/24,UPI
+1065, Kiran ,Printer,Electronics,South,2897.0,2,2024-01-19,UPI
+1066,Rohit,Headphones,Accessories,West,41613.0,3,28 Feb 2024,UPI
+1067,Aman,Monitor,Electronics,west,28807.0,2,19-02-2024,Cash
+1068, Kiran ,Keyboard,Accessories,south,44137.0,1,April 26 2024,UPI
+1069,Sneha,Printer,Electronics,East,41690.0,1,09-02-2024,Card
+1070,ROHIT,Keyboard,Accessories,north,52544.0,2,02-02-2024,UPI
+1071,Sneha,Mouse,Accessories,north,45197.0,3,12-01-2024,Card
+1072,KIRAN,Printer,Electronics,north,42847.0,1,January 04 2024,Cash
+1073,rohit,Keyboard,Accessories,west,3438.0,1,January 31 2024,Cash
+1074, Vikram ,Printer,Electronics,north,28467.0,1,16-04-2024,UPI
+1075,NEHA,Monitor,Electronics,north,7511.0,3,08-01-2024,UPI
+1076,sneha,Printer,Electronics,North,43054.0,2,April 10 2024,UPI
+1077,ankit,Keyboard,Accessories,North,1185.0,2,10 Mar 2024,UPI
+1078,Sneha,Keyboard,Accessories,west,12419.0,3,08/03/24,Cash
+1079,Priya,Headphones,Accessories,west,30622.0,3,28/02/24,Cash
+1080,NEHA,Laptop,Electronics,east,47687.0,1,17 Jan 2024,Cash
+1081, Rohit ,Headphones,Accessories,north,7499.0,1,13-02-2024,Card
+1082,KIRAN,Keyboard,Accessories,north,46011.0,1,25/02/24,Cash
+1083,ROHIT,Laptop,Electronics,East,50170.0,1,February 06 2024,UPI
+1084,Neha,Printer,Electronics,East,23945.0,2,13-04-2024,Card
+1085,Kiran,Printer,Electronics,west,23270.0,1,19/01/24,Card
+1086,Ankit,Keyboard,Accessories,east,25251.0,2,April 06 2024,Cash
+1087,NEHA,Monitor,Electronics,West,40785.0,3,25/02/24,UPI
+1088,Pooja,Monitor,Electronics,west,,3,07 Feb 2024,UPI
+1089, Rohit ,Mouse,Accessories,east,33785.0,1,25/02/24,Cash
+1090,Rohit,Monitor,Electronics,West,2366.0,3,16 Apr 2024,Card
+1091,Rohit,Headphones,Accessories,south,,3,2024-04-09,Card
+1092, Ankit ,Printer,Electronics,east,16484.0,1,23-01-2024,UPI
+1093, Priya ,Monitor,Electronics,north,20845.0,1,09-02-2024,Card
+1094,priya,Laptop,Electronics,East,26197.0,1,February 27 2024,UPI
+1095, Priya ,Monitor,Electronics,east,54147.0,1,01-02-2024,Card
+1096,Rohit,Monitor,Electronics,east,51755.0,3,09 Jan 2024,Cash
+1097,Pooja,Printer,Electronics,west,58231.0,2,January 17 2024,UPI
+1098,VIKRAM,Printer,Electronics,West,28748.0,3,2024-01-24,UPI
+1099,priya,Mouse,Accessories,South,20385.0,2,17-03-2024,Cash
+1000,Priya,Printer,Electronics,North,2639.0,1,16-03-2024,UPI
+1001,pooja,Headphones,Accessories,east,47925.0,3,13/04/24,UPI
+1002, Aman ,Mouse,Accessories,North,7698.0,3,13/04/24,Cash
+1003,Pooja,Keyboard,Accessories,north,59028.0,2,08 Apr 2024,Card
+1004,aman,Monitor,Electronics,west,14730.0,1,2024-03-18,Card

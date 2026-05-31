@@ -1,0 +1,23 @@
+SALES SUMMARY REPORT
+====================
+
+Total Sales: 2949132.6530612246
+Average Sales: 29491.33
+
+Region-wise Sales:
+Region
+East     644326.000000
+North    902571.000000
+South    606771.326531
+West     795464.326531
+Name: Sales, dtype: float64
+
+Product-wise Sales:
+Product
+Headphones    520861.326531
+Keyboard      362697.000000
+Laptop        383694.000000
+Monitor       467396.326531
+Mouse         551085.000000
+Printer       663399.000000
+Name: Sales, dtype: float64
